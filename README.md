@@ -1,4 +1,4 @@
-<h1 align="center">Vince Video Editor</h1>
+<h1 align="center">Brand Commercial Video Editor</h1>
 
 <p align="center"><strong>A browser-based video editor with frame-accurate editing and AI-generated motion graphics that match the brand.</strong></p>
 
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="media/editor.jpg" alt="Vince Video Editor showing a generated bus card with grouped artwork and Hebrew text above the caption, video, and music tracks" width="1280">
+  <img src="media/editor.jpg" alt="Brand Commercial Video Editor showing a generated bus card with grouped artwork and Hebrew text above the caption, video, and music tracks" width="1280">
 </p>
 
 ## Why I built it
