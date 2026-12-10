@@ -6,7 +6,9 @@
   Editable AI screens · Frame-based timeline · Direct layer editing · MP4 export
 </p>
 
-<img src="media/editor.jpg" alt="Vince Video Editor showing a generated bus card with grouped artwork and Hebrew text above the caption, video, and music tracks" width="1280">
+<p align="center">
+  <img src="media/editor.jpg" alt="Vince Video Editor showing a generated bus card with grouped artwork and Hebrew text above the caption, video, and music tracks" width="1280">
+</p>
 
 ## Why I built it
 
@@ -16,8 +18,10 @@ A generated clip can be close to what you want and still need a shorter beat, a 
 
 Open **Add Screen** at the playhead, enter the exact caption and duration, and describe the look and movement in Hebrew or English. The local model chooses a layout, artwork, colors, and animation from the Vince brand assets and motion styles. The editor inserts the result as a clip with a separate text layer and selectable artwork, so you can revise the wording, move or resize the artwork, and trim or reorder the clip.
 
-<img src="media/generation-dialog.png" alt="Add Screen dialog with a Hebrew caption, a duration of 2.5 seconds, and a prompt for a yellow bus sliding in from the right" width="380">
-<img src="media/brand-screen.gif" alt="The exported screen shows a yellow bus and Hebrew title sliding in from the right over a blue background with road markings" width="216">
+<p align="center">
+  <img src="media/generation-dialog.png" alt="Add Screen dialog with a Hebrew caption, a duration of 2.5 seconds, and a prompt for a yellow bus sliding in from the right" width="380">
+  <img src="media/brand-screen.gif" alt="The exported screen shows a yellow bus and Hebrew title sliding in from the right over a blue background with road markings" width="216">
+</p>
 
 I asked for a yellow bus to slide in from the right over a blue background with road markings. The animation shown here comes from the editor’s MP4 export.
 
@@ -31,7 +35,9 @@ I asked for a yellow bus to slide in from the right over a blue background with 
 
 ## An edit in practice
 
-<img src="media/resize-and-recolor.gif" alt="Side-by-side footage from the Vince title card before and after editing its logo size, line breaks, and text color" width="444">
+<p align="center">
+  <img src="media/resize-and-recolor.gif" alt="Side-by-side footage from the Vince title card before and after editing its logo size, line breaks, and text color" width="444">
+</p>
 
 Original render on the left. On the right, the logo is smaller and repositioned, the caption uses two lines, and the wordmark is yellow. The revised frame comes from a test MP4 exported by the editor.
 
