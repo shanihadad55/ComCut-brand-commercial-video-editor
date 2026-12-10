@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="media/comcut-logo.png" alt="ComCut" width="216">
+  <img src="media/comcut-banner.png" alt="ComCut" width="1280">
 </h1>
 
 <p align="center"><strong>A browser-based video editor for any brand.</strong></p>
