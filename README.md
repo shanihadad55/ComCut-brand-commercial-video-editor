@@ -8,13 +8,19 @@
   Editable AI screens · Frame-based timeline · Direct layer editing · MP4 export
 </p>
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=U-7Ho6c6L10"><strong>Watch a video made with ComCut</strong></a>
+</p>
+
 ## Why I built it
 
 A generated clip can be close to what you want and still need a shorter beat, a smaller logo, or one line of copy fixed. I built ComCut to make those changes and create editable motion graphics in the same timeline.
 
 ## Example project — Vince launch video
 
-The first project I edited in ComCut was the launch video for Vince, an Israeli parking and driving assistant. The walkthrough below uses that project’s footage, Hebrew captions, and brand assets. [Explore the Vince project](https://github.com/shanihadad55/vince-showcase)
+The first project I edited in ComCut was the launch video for Vince, an Israeli parking and driving assistant. The walkthrough below uses that project’s footage, Hebrew captions, and brand assets.
+
+**[Watch the finished launch video on YouTube](https://www.youtube.com/watch?v=U-7Ho6c6L10)** | [Explore the Vince project](https://github.com/shanihadad55/vince-showcase)
 
 <p align="center">
   <img src="media/editor.jpg" alt="The Vince launch video project in ComCut, with a generated bus card and its Hebrew text selected as a group above the timeline" width="1280">
