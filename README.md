@@ -12,6 +12,10 @@
   <a href="https://www.youtube.com/watch?v=U-7Ho6c6L10"><strong>Watch a video made with ComCut</strong></a>
 </p>
 
+## Demo
+
+https://github.com/user-attachments/assets/edc06171-5576-4ad5-9758-5486dfa1520a
+
 ## Why I built it
 
 A generated clip can be close to what you want and still need a shorter beat, a smaller logo, or one line of copy fixed. I built ComCut to make those changes and create editable motion graphics in the same timeline.
